@@ -58,7 +58,7 @@ cd aims-directory-generator
 
 2. Open Jupyter Notebook (or Google Colab) and navigate to the folder containing the notebook.
 
-3. Open directory Working-directory-Generator-Project.
+3. Open the file named `Group15_PPEQ`.
 
 4. Run each cell sequentially
 
