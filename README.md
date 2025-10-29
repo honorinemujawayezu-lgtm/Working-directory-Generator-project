@@ -46,7 +46,7 @@ This project was developed as part of our Python Programming Course Assessment a
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/yourusername/aims-directory-generator.git
+git clone https://github.com/honorinemujawayezu-lgtm/aims-directory-generator.git
 cd aims-directory-generator
 ```
 
